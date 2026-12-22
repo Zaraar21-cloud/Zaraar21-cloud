@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
+<title id="title">Hey There!</title>
+<desc id="desc">ASCII letters beside a rotating trefoil knot shaded with punctuation and letters.</desc>
+<style>
+text{font-family:Consolas,"Liberation Mono","Courier New",monospace;white-space:pre;font-weight:700}
+</style>
+<defs>
+<linearGradient id="ink" x1="0" y1="0" x2="0.25" y2="1"><stop stop-color="#f0fcff"/><stop offset="1" stop-color="#8cbfff"/></linearGradient>
+<linearGradient id="loop" gradientUnits="userSpaceOnUse" x1="50" y1="20" x2="240" y2="285"><stop stop-color="#aefff7"/><stop offset=".5" stop-color="#65d7ff"/><stop offset="1" stop-color="#9a8fff"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".53" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="surface" x2="1" y2=".25"><stop stop-color="#090f1e"/><stop offset="1" stop-color="#0c1931"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#29466a" opacity=".52"/></pattern>
+<g id="word" xml:space="preserve" font-size="15.7"><text x="0" y="14" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###                           ###########  ###                                     ###</text>
+<text x="0" y="28.5" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###                           ###########  ###                                     ###</text>
+<text x="0" y="43" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###                               ###      ###                                     ###</text>
+<text x="0" y="57.5" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###   ######   ###  ###           ###      ### ####    ######   ### ###   ######   ###</text>
+<text x="0" y="72" textLength="768.20" lengthAdjust="spacingAndGlyphs">#########  ########  ###  ###           ###      #########  ########  #######  ########  ###</text>
+<text x="0" y="86.5" textLength="768.20" lengthAdjust="spacingAndGlyphs">#########  ###  ###  ###  ###           ###      ####  ###  ###  ###  ####     ###  ###  ###</text>
+<text x="0" y="101" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###  ########  ###  ###           ###      ###   ###  ########  ###      ########  ###</text>
+<text x="0" y="115.5" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###  ########  ###  ###           ###      ###   ###  ########  ###      ########     </text>
+<text x="0" y="130" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###  ###       ###  ###           ###      ###   ###  ###       ###      ###          </text>
+<text x="0" y="144.5" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###  #######   ########           ###      ###   ###  #######   ###      #######   ###</text>
+<text x="0" y="159" textLength="768.20" lengthAdjust="spacingAndGlyphs">###   ###   #######   #######           ###      ###   ###   #######  ###       #######  ###</text>
+<text x="0" y="173.5" textLength="768.20" lengthAdjust="spacingAndGlyphs">                          ###                                                               </text>
+<text x="0" y="188" textLength="768.20" lengthAdjust="spacingAndGlyphs">                      #######                                                               </text>
+<text x="0" y="202.5" textLength="768.20" lengthAdjust="spacingAndGlyphs">                      ######                                                                </text></g>
+<mask id="letters"><use xlink:href="#word" fill="white"/></mask>
+</defs>
+<rect width="1200" height="312" rx="16" fill="url(#surface)"/>
+<rect width="1200" height="312" rx="16" fill="url(#grid)"/>
+<g transform="translate(82 63) skewX(-9)">
+<use xlink:href="#word" transform="translate(6 9)" fill="#20519b"/>
+<use xlink:href="#word" fill="url(#ink)"/>
+
+</g>
+<g transform="translate(840 4)" fill="url(#loop)" font-size="10" xml:space="preserve"><g><text x="140" y="27.84" textLength="60.00" lengthAdjust="spacingAndGlyphs">#%%%###%%%XO</text><text x="125" y="36.76" textLength="85.00" lengthAdjust="spacingAndGlyphs">%XXXXXX%%%%%%%XXO</text><text x="115" y="45.68" textLength="105.00" lengthAdjust="spacingAndGlyphs">XXOOooooOOXXX%%%XXOo*</text><text x="105" y="54.6" textLength="120.00" lengthAdjust="spacingAndGlyphs">%OOo*++===+*oOOXXXXXOo*+</text><text x="100" y="63.519999999999996" textLength="130.00" lengthAdjust="spacingAndGlyphs">XOo*+=-::::-:=*oOXXXXOoo*+</text><text x="95" y="72.44" textLength="135.00" lengthAdjust="spacingAndGlyphs">Ooo*=-:::-==o   *oOOOOOo**+</text><text x="90" y="81.36" textLength="145.00" lengthAdjust="spacingAndGlyphs">OOo*+=-:--=       oOOOooo*+++</text><text x="90" y="90.28" textLength="145.00" lengthAdjust="spacingAndGlyphs">OOo*+=-:-=        ooOOooo*+=+</text><text x="85" y="99.2" textLength="150.00" lengthAdjust="spacingAndGlyphs">O##%%%XXXXOOOooOOO Ooooo***+=+</text><text x="70" y="108.12" textLength="165.00" lengthAdjust="spacingAndGlyphs">###%%XXOOooo********++XOoo***++=+</text><text x="55" y="117.03999999999999" textLength="180.00" lengthAdjust="spacingAndGlyphs">@##%%XXOOooo***++++++++++Ooo****+==*</text><text x="45" y="125.96" textLength="190.00" lengthAdjust="spacingAndGlyphs">###%%XOOoo**+++========-===Ooo***++=+*</text><text x="35" y="134.88" textLength="210.00" lengthAdjust="spacingAndGlyphs">###%%XOoo**+==++++++++======-Ooo**+===++++</text><text x="30" y="143.8" textLength="225.00" lengthAdjust="spacingAndGlyphs">#%%%XOoo*++++++***o*=  *+++==Xooo++===+*+**++</text><text x="25" y="152.72" textLength="240.00" lengthAdjust="spacingAndGlyphs">%%XXOOo**+++*oX%%%XXO*       %Oo*++====+=+*****+</text><text x="20" y="161.64" textLength="250.00" lengthAdjust="spacingAndGlyphs">%XXOOo**+=+*O*OXX%%%%XXo      OOo*++===+*=*oOOOoo+</text><text x="20" y="170.56" textLength="255.00" lengthAdjust="spacingAndGlyphs">XOOoo*++++*   *OX%%%%%%XOo   OOo*++====+-=*OXXXXOo+</text><text x="20" y="179.48" textLength="260.00" lengthAdjust="spacingAndGlyphs">ooo*+++=+*     oOXX%%%#%%XXoOOo*+==-==+  =*OX%%%XO*+</text><text x="20" y="188.4" textLength="265.00" lengthAdjust="spacingAndGlyphs">***++==++*      *OOX%%%##%%%%X*++=-==+    *X%##%XOo+=</text><text x="20" y="197.32" textLength="265.00" lengthAdjust="spacingAndGlyphs">+++====+++       +oOOX%%%%#%%%%%%-==+      %##%%XO*+=</text><text x="20" y="206.24" textLength="265.00" lengthAdjust="spacingAndGlyphs">+======+++++      +*oOOXX%%%%%%%%%%%%%######%%XOo**+=</text><text x="25" y="215.16" textLength="260.00" lengthAdjust="spacingAndGlyphs">=---========+O% %%%=+*oOOXXXX%%%%%%%%%XXXXXOOoo**+=+</text><text x="30" y="224.07999999999998" textLength="250.00" lengthAdjust="spacingAndGlyphs">---=========++oOOXOO=+**ooOOOOXOXXXOOOOOooo***+=++</text><text x="35" y="233" textLength="240.00" lengthAdjust="spacingAndGlyphs">---======-=++***o**++=-=++***oooooooooo***+++++*</text><text x="45" y="241.92" textLength="225.00" lengthAdjust="spacingAndGlyphs">--====---===+++==----=+=-==++++++++++++++++*o</text><text x="55" y="250.84" textLength="200.00" lengthAdjust="spacingAndGlyphs">=====------------=*     ++===++++++++**o</text><text x="75" y="259.76" textLength="50.00" lengthAdjust="spacingAndGlyphs">=========+</text></g></g>
+</svg>

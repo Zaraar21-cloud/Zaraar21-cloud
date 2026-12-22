@@ -1,11 +1,11 @@
 # Visual credits
 
-The profile and FindR illustrations were generated for this README. Product screenshots use the public demos, the local Parcel storefront, and sample data. The C excerpt comes from [Hangman.c](https://github.com/Zaraar21-cloud/c-projects/blob/main/Hangman.c).
+The animated ASCII greeting uses an original rotating trefoil, inspired by [Andy Sloane’s explanation of ASCII rendering](https://www.a1k0n.net/2011/07/20/donut-math.html). The FindR illustration was generated for this README. The other previews show the public demos with sample data.
 
-- [JalKavach](https://github.com/Zaraar21-cloud/JalKavach/blob/main/public/mark.svg) and [Parcel](https://github.com/Zaraar21-cloud/mern-stack-demo/blob/main/public/images/logo.svg) supply their own product marks. The JalKavach map uses [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [OpenMapTiles](https://openmaptiles.org/) and [OpenFreeMap](https://openfreemap.org/).
+- [JalKavach](https://github.com/Zaraar21-cloud/JalKavach/blob/main/public/mark.svg) supplies its own product mark. The JalKavach map uses [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [OpenMapTiles](https://openmaptiles.org/) and [OpenFreeMap](https://openfreemap.org/).
 - Brand icons from [Simple Icons](https://simpleicons.org/) use the [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/). The trademarks belong to their respective owners.
 - LinkedIn mark from [Font Awesome Free by Fonticons, Inc.](https://fontawesome.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Brand icons were scaled, recolored and placed on a dark background.
-- Live charts by [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) and [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats).
+- Live charts by [GitHub Chart](https://ghchart.rshah.org/), [GitHub Profile Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) and [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats).
 
 ## Lucide section and fuel icons
 

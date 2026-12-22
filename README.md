@@ -3,9 +3,9 @@
   <img src="Assets/showcase/hello.svg" width="100%" alt="Hey There! in ASCII beside a rotating three-dimensional knot">
 </picture>
 
-I’m **Zaraar**, a computer science student focused on AI and machine learning. I’ve been making games in Roblox Studio for over three years.
+I’m **Zaraar**, a computer science student focused on AI and machine learning.
 
-At college, I built two attendance apps. One checks you in. The other tells you how many classes you can skip.
+I work on projects that catch my interest. Lately, I’ve been learning how to work with AI agents.
 
 <sub><a href="mailto:zararmohammed21@gmail.com"><img src="Assets/icons/gmail.svg" alt="" width="18" height="18" align="absmiddle">&nbsp;Email</a> &thinsp; <a href="https://www.linkedin.com/in/mohammed-zaraar-javed-b17a28301/"><img src="Assets/icons/linkedin.svg" alt="" width="18" height="18" align="absmiddle">&nbsp;LinkedIn</a> &thinsp; <a href="https://discord.gg/NSSqpAkf23"><img src="Assets/icons/discord.svg" alt="" width="18" height="18" align="absmiddle">&nbsp;Discord</a> &thinsp; <a href="https://github.com/Zaraar21-cloud?tab=repositories"><img src="Assets/icons/github.svg" alt="" width="18" height="18" align="absmiddle">&nbsp;Repos</a></sub>
 
@@ -13,7 +13,7 @@ At college, I built two attendance apps. One checks you in. The other tells you 
 
 I’m curious about how vision models pick out details in a photo and how language models handle the same request in Telugu, Hindi and English. I’m also practicing data structures and algorithms, getting comfortable with Linux and building full-stack apps.
 
-**I’m looking for collaborators** on campus tools, machine learning experiments and Roblox games.
+If you’re building a tool for campus or working on a machine learning project, I’d love to hear about it and see how I can help.
 
 ## <img src="Assets/icons/layers.svg" alt="" width="23" height="23" align="absmiddle"> Skills and tools
 
@@ -24,7 +24,7 @@ I’m curious about how vision models pick out details in a photo and how langua
 <img src="Assets/icons/html5.svg" alt="HTML5" title="HTML5" width="28" height="28" align="absmiddle"> <img src="Assets/icons/css.svg" alt="CSS" title="CSS" width="28" height="28" align="absmiddle"> <img src="Assets/icons/react.svg" alt="React" title="React" width="28" height="28" align="absmiddle"> <img src="Assets/icons/nextdotjs.svg" alt="Next.js" title="Next.js" width="28" height="28" align="absmiddle"> <img src="Assets/icons/flutter.svg" alt="Flutter" title="Flutter" width="28" height="28" align="absmiddle"> <img src="Assets/icons/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="28" height="28" align="absmiddle"> <img src="Assets/icons/nodedotjs.svg" alt="Node.js" title="Node.js" width="28" height="28" align="absmiddle"> <img src="Assets/icons/supabase.svg" alt="Supabase" title="Supabase" width="28" height="28" align="absmiddle"> <img src="Assets/icons/firebase.svg" alt="Firebase" title="Firebase" width="28" height="28" align="absmiddle">
 
 **Tools and platforms**<br>
-<img src="Assets/icons/robloxstudio.svg" alt="Roblox Studio" title="Roblox Studio" width="28" height="28" align="absmiddle"> <img src="Assets/icons/git.svg" alt="Git" title="Git" width="28" height="28" align="absmiddle"> <img src="Assets/icons/github.svg" alt="GitHub" title="GitHub" width="28" height="28" align="absmiddle"> <img src="Assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="28" height="28" align="absmiddle"> <img src="Assets/icons/androidstudio.svg" alt="Android Studio" title="Android Studio" width="28" height="28" align="absmiddle"> <img src="Assets/icons/vercel.svg" alt="Vercel" title="Vercel" width="28" height="28" align="absmiddle"> <img src="Assets/icons/npm.svg" alt="npm" title="npm" width="28" height="28" align="absmiddle"> <img src="Assets/icons/linux.svg" alt="Linux" title="Linux" width="28" height="28" align="absmiddle">
+<img src="Assets/icons/robloxstudio.svg" alt="Roblox Studio" title="Roblox Studio · 3+ years of experience" width="28" height="28" align="absmiddle"> <img src="Assets/icons/git.svg" alt="Git" title="Git" width="28" height="28" align="absmiddle"> <img src="Assets/icons/github.svg" alt="GitHub" title="GitHub" width="28" height="28" align="absmiddle"> <img src="Assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="28" height="28" align="absmiddle"> <img src="Assets/icons/androidstudio.svg" alt="Android Studio" title="Android Studio" width="28" height="28" align="absmiddle"> <img src="Assets/icons/vercel.svg" alt="Vercel" title="Vercel" width="28" height="28" align="absmiddle"> <img src="Assets/icons/npm.svg" alt="npm" title="npm" width="28" height="28" align="absmiddle"> <img src="Assets/icons/linux.svg" alt="Linux" title="Linux" width="28" height="28" align="absmiddle">
 
 ## <img src="Assets/icons/folder-open.svg" alt="" width="23" height="23" align="absmiddle"> Projects
 

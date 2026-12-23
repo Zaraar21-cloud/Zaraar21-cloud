@@ -47,8 +47,8 @@ If you’re building a tool for campus or working on a machine learning project,
       <sub>Sep 2026</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/charan27teja/FindR/tree/improve/lost-and-found#readme"><img src="Assets/showcase/findr.webp" width="100%" alt="FindR — Lost and found sign-in with a red backpack and star keychain"></a>
-      <p><strong><a href="https://github.com/charan27teja/FindR/tree/improve/lost-and-found#readme">FindR</a></strong> · <a href="https://github.com/charan27teja/FindR/tree/improve/lost-and-found">Team repo</a> · <a href="https://findr-web-five.vercel.app/">Earlier demo</a></p>
+      <a href="https://github.com/charan27teja/FindR#readme"><img src="Assets/showcase/findr.webp" width="100%" alt="FindR — Lost and found sign-in with a red backpack and star keychain"></a>
+      <p><strong><a href="https://github.com/charan27teja/FindR#readme">FindR</a></strong> · <a href="https://github.com/charan27teja/FindR">Team repo</a> · <a href="https://findr-web-five.vercel.app/">Demo</a></p>
       <p>Our team built a lost and found for campuses and events. Search by festival name, describe the red backpack and save the detail about the star keychain for the claim.</p>
       <sub>Next.js · TypeScript · Supabase</sub><br>
       <sub>Aug 2026</sub>
@@ -56,15 +56,15 @@ If you’re building a tool for campus or working on a machine learning project,
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Zaraar21-cloud/AscendAttendance_Logger/tree/improve/member-check-in#readme"><img src="Assets/showcase/ascend.webp" width="100%" alt="Ascend — QR check-in with centre hours and automatic check-out time"></a>
-      <p><strong><a href="https://github.com/Zaraar21-cloud/AscendAttendance_Logger/tree/improve/member-check-in#readme">Ascend</a></strong> · <a href="https://github.com/Zaraar21-cloud/AscendAttendance_Logger/tree/improve/member-check-in">Code</a> · <a href="https://ascend-attendance-logger.web.app/">Earlier demo</a></p>
+      <a href="https://github.com/Zaraar21-cloud/AscendAttendance_Logger#readme"><img src="Assets/showcase/ascend.webp" width="100%" alt="Ascend — QR check-in with centre hours and automatic check-out time"></a>
+      <p><strong><a href="https://github.com/Zaraar21-cloud/AscendAttendance_Logger#readme">Ascend</a></strong> · <a href="https://github.com/Zaraar21-cloud/AscendAttendance_Logger">Code</a> · <a href="https://ascend-attendance-logger.web.app/">Demo</a></p>
       <p>At Sreenidhi Ascend, members scan a QR code instead of signing a paper register. They can see when their visit ends, even when lunch cuts it short.</p>
       <sub>JavaScript · Firebase · Apps Script</sub><br>
       <sub>Aug 2026</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Zaraar21-cloud/Attendify/tree/improve/attendance-planner#readme"><img src="Assets/showcase/attend.webp" width="100%" alt="Attendify — Attendance after two planned absences"></a>
-      <p><strong><a href="https://github.com/Zaraar21-cloud/Attendify/tree/improve/attendance-planner#readme">Attendify</a></strong> · <a href="https://github.com/Zaraar21-cloud/Attendify/tree/improve/attendance-planner">Code</a> · <a href="https://attendify-web.netlify.app/">Earlier demo</a></p>
+      <a href="https://github.com/Zaraar21-cloud/Attendify#readme"><img src="Assets/showcase/attend.webp" width="100%" alt="Attendify — Attendance after two planned absences"></a>
+      <p><strong><a href="https://github.com/Zaraar21-cloud/Attendify#readme">Attendify</a></strong> · <a href="https://github.com/Zaraar21-cloud/Attendify">Code</a> · <a href="https://attendify-web.netlify.app/">Demo</a></p>
       <p>If I’ve attended 48 out of 60 classes, can I miss two more and stay above 75%? The planner shows 77.42% and lets me try other scenarios without changing my record.</p>
       <sub>Next.js · TypeScript · EasyOCR</sub><br>
       <sub>Aug 2026</sub>

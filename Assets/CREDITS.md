@@ -1,6 +1,6 @@
 # Visual credits
 
-The animated ASCII greeting uses an original rotating trefoil, inspired by [Andy Sloane’s explanation of ASCII rendering](https://www.a1k0n.net/2011/07/20/donut-math.html). The FindR illustration was generated for this README. The other previews show the public demos with sample data.
+The animated ASCII greeting uses an original rotating trefoil, inspired by [Andy Sloane’s explanation of ASCII rendering](https://www.a1k0n.net/2011/07/20/donut-math.html). FindR, Ascend and Attendify show local builds of the linked branches with sample data. The FindR sign-in page includes an illustration generated for that project. JalKavach and USHNA show their public demos.
 
 - [JalKavach](https://github.com/Zaraar21-cloud/JalKavach/blob/main/public/mark.svg) supplies its own product mark. The JalKavach map uses [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [OpenMapTiles](https://openmaptiles.org/) and [OpenFreeMap](https://openfreemap.org/).
 - Brand icons from [Simple Icons](https://simpleicons.org/) use the [CC0 dedication](https://creativecommons.org/publicdomain/zero/1.0/). The trademarks belong to their respective owners.
